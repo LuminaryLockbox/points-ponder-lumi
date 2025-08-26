@@ -1,0 +1,31 @@
+{
+  "name": "my-app-ponder-lumi",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ponder dev",
+    "start": "ponder start",
+    "db": "ponder db",
+    "codegen": "ponder codegen",
+    "lint": "npx prettier . --write",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.56.0",
+    "ethers": "^5.8.0",
+    "hono": "^4.5.0",
+    "ponder": "^0.12.3",
+    "viem": "^2.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "eslint": "^8.53.0",
+    "eslint-config-ponder": "^0.12.3",
+    "prettier": "3.6.2",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
